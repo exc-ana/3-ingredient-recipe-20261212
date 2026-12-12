@@ -1,8 +1,8 @@
 # Hazelnut Brown Butter Spaghetti
 
-![make.fun](https://make.fun/badge/u-jackxyz72-the-3-ingredient-home-recipe-that-tastes-c8a3559f.svg)
-![rank](https://make.fun/badge/u-jackxyz72-the-3-ingredient-home-recipe-that-tastes-c8a3559f/exc-ana/3-ingredient-recipe-20261212/rank.svg)
-![reward](https://make.fun/badge/u-jackxyz72-the-3-ingredient-home-recipe-that-tastes-c8a3559f/exc-ana/3-ingredient-recipe-20261212/reward.svg)
+[![make.fun bounty](https://make.fun/badge/u-jackxyz72-the-3-ingredient-home-recipe-that-tastes-c8a3559f.svg)](https://make.fun/competitions/u-jackxyz72-the-3-ingredient-home-recipe-that-tastes-c8a3559f)
+[![rank](https://make.fun/badge/u-jackxyz72-the-3-ingredient-home-recipe-that-tastes-c8a3559f/exc-ana/3-ingredient-recipe-20261212/rank.svg)](https://make.fun/competitions/u-jackxyz72-the-3-ingredient-home-recipe-that-tastes-c8a3559f)
+[![reward](https://make.fun/badge/u-jackxyz72-the-3-ingredient-home-recipe-that-tastes-c8a3559f/exc-ana/3-ingredient-recipe-20261212/reward.svg)](https://make.fun/competitions/u-jackxyz72-the-3-ingredient-home-recipe-that-tastes-c8a3559f)
 
 Entry for the make.fun bounty **The 3-Ingredient Home Recipe That Tastes Expensive**
 (slug `u-jackxyz72-the-3-ingredient-home-recipe-that-tastes-c8a3559f`).
